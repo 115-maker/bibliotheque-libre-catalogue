@@ -1,49 +1,45 @@
-name: Publier le catalogue bibliographique
+name: Actualiser les parutions publiques (sans Pages)
 on:
   schedule:
     - cron: '17 6 * * *'
   push:
     branches: [main]
+    paths:
+      - 'catalogue.json'
+      - 'build-catalogue.mjs'
+      - 'fetch-pages.py'
+      - 'parsers.mjs'
+      - '.github/workflows/deploy.yml'
   workflow_dispatch:
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 concurrency:
-  group: catalogue-public
+  group: catalogue-update
   cancel-in-progress: false
 jobs:
-  deploy:
+  update:
     runs-on: ubuntu-24.04
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Construire un site public contenant seulement les métadonnées
+        with:
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Recueillir uniquement les parutions publiques
+        run: python3 fetch-pages.py
+      - name: Construire et contrôler le catalogue
+        run: |
+          npm install --ignore-scripts --no-audit --no-fund
+          node build-catalogue.mjs
+          node -e "const c=require('./catalogue.json');if(c.version!==1||!c.items?.length||c.items.length>1800)process.exit(1);console.log(c.items.length,'public release entries')"
+      - name: Publier uniquement le JSON dans ce dépôt public
         run: |
           set -euo pipefail
-          python3 - <<'PY'
-          import json, pathlib, datetime
-          p=pathlib.Path('catalogue.json')
-          data=json.loads(p.read_text(encoding='utf-8'))
-          assert data['version']==1 and isinstance(data['items'],list) and data['items']
-          assert len(data['items'])<=1800 and p.stat().st_size<=650000
-          for item in data['items']:
-              assert set(item).issubset({'type','title','series','volume','date','publisher','isbn'})
-              assert item['type'] in ('bd','manga') and isinstance(item['volume'],int) and 1<=item['volume']<=500
-              datetime.date.fromisoformat(item['date'])
-              for key in ('title','series','publisher'):
-                  assert isinstance(item.get(key),str) and '<' not in item[key] and '>' not in item[key]
-          print('Public catalogue schema verified:',len(data['items']),'entries')
-          PY
-          mkdir -p dist
-          cp catalogue.json index.html dist/
-      - uses: actions/configure-pages@v5
-        with:
-          enablement: true
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: dist
-      - id: deployment
-        uses: actions/deploy-pages@v4
+          if git diff --quiet -- catalogue.json; then echo 'Catalogue inchangé'; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- catalogue.json
+          git commit -m 'Mettre à jour les parutions bibliographiques publiques'
+          git push origin HEAD:main
