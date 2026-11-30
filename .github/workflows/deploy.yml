@@ -32,6 +32,7 @@ jobs:
       - name: Construire et contrôler le catalogue
         run: |
           npm install --ignore-scripts --no-audit --no-fund
+          node check-cover.mjs
           node diagnose-pages.mjs
           node build-catalogue.mjs
           node -e "const c=require('./catalogue.json');if(c.version!==1||!c.items?.length||c.items.length>1800)process.exit(1);console.log(c.items.length,'public release entries')"
