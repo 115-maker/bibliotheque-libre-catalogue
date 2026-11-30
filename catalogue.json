@@ -1371,6 +1371,15 @@
     },
     {
       "type": "manga",
+      "title": "La Bête du Roi 5. Tome 5",
+      "series": "La Bête du Roi",
+      "volume": 5,
+      "date": "2026-12-02",
+      "publisher": "Kazé",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
       "title": "La couche est pleine 4. Tome 4",
       "series": "La couche est pleine",
       "volume": 4,
@@ -1506,6 +1515,15 @@
     },
     {
       "type": "manga",
+      "title": "Shiba Inu Rooms 5. Tome 5",
+      "series": "Shiba Inu Rooms",
+      "volume": 5,
+      "date": "2026-12-02",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
       "title": "Shimazaki in the Land of Peace 6. Tome 6",
       "series": "Shimazaki in the Land of Peace",
       "volume": 6,
@@ -1518,6 +1536,24 @@
       "title": "Smile ! 9. Tome 9",
       "series": "Smile !",
       "volume": 9,
+      "date": "2026-12-02",
+      "publisher": "Mangetsu",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "SSS Class Revival Hunter 2. Tome 2",
+      "series": "SSS Class Revival Hunter",
+      "volume": 2,
+      "date": "2026-12-02",
+      "publisher": "Pika",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Swingin' Dragon & Tiger Boogie 6. Tome 6",
+      "series": "Swingin' Dragon & Tiger Boogie",
+      "volume": 6,
       "date": "2026-12-02",
       "publisher": "Mangetsu",
       "isbn": ""
@@ -1569,6 +1605,15 @@
     },
     {
       "type": "manga",
+      "title": "Völundio - Chroniques des lames sacrées 5. Tome 5",
+      "series": "Völundio - Chroniques des lames sacrées",
+      "volume": 5,
+      "date": "2026-12-02",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
       "title": "Wind Breaker 25. Tome 25",
       "series": "Wind Breaker",
       "volume": 25,
@@ -1583,6 +1628,267 @@
       "volume": 8,
       "date": "2026-12-02",
       "publisher": "Pika",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "#DRCL Midnight Children 7. Tome 7",
+      "series": "#DRCL Midnight Children",
+      "volume": 7,
+      "date": "2026-12-03",
+      "publisher": "Ki-oon",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Colori Colore Creare 7. Tome 7",
+      "series": "Colori Colore Creare",
+      "volume": 7,
+      "date": "2026-12-03",
+      "publisher": "Ki-oon",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Die & Retry 11. Tome 11",
+      "series": "Die & Retry",
+      "volume": 11,
+      "date": "2026-12-03",
+      "publisher": "Delcourt",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Dimensional Mercenary 6. Tome 6",
+      "series": "Dimensional Mercenary",
+      "volume": 6,
+      "date": "2026-12-03",
+      "publisher": "Kbooks",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Durango 20. Alaska",
+      "series": "Durango",
+      "volume": 20,
+      "date": "2026-12-03",
+      "publisher": "Soleil",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Glitch 2. Tome 2",
+      "series": "Glitch",
+      "volume": 2,
+      "date": "2026-12-03",
+      "publisher": "Ki-oon",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Héraclès (Graph Zeppelin) 2. La Grande Épreuve",
+      "series": "Héraclès (Graph Zeppelin)",
+      "volume": 2,
+      "date": "2026-12-03",
+      "publisher": "Graph Zeppelin",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Jujutsu Kaisen - Modulo 2. Tome 2",
+      "series": "Jujutsu Kaisen - Modulo",
+      "volume": 2,
+      "date": "2026-12-03",
+      "publisher": "Ki-oon",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "L'Apprenti de Lord Magear 5. Tome 5",
+      "series": "L'Apprenti de Lord Magear",
+      "volume": 5,
+      "date": "2026-12-03",
+      "publisher": "Mana Books",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "L'Armure et la Couronne 4. Tome 4",
+      "series": "L'Armure et la Couronne",
+      "volume": 4,
+      "date": "2026-12-03",
+      "publisher": "Kbooks",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Le diable s'habille en papa 4. Tome 4",
+      "series": "Le diable s'habille en papa",
+      "volume": 4,
+      "date": "2026-12-03",
+      "publisher": "Mana Books",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Légende vivante 18. Tome 18",
+      "series": "Légende vivante",
+      "volume": 18,
+      "date": "2026-12-03",
+      "publisher": "Delcourt",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Les 100 petites amies qui t'aiiiment à en mourir 20. Tome 20",
+      "series": "Les 100 petites amies qui t'aiiiment à en mourir",
+      "volume": 20,
+      "date": "2026-12-03",
+      "publisher": "Mana Books",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Les Carnets de l'apothicaire - Enquêtes à la Cour 21. Tome 21",
+      "series": "Les Carnets de l'apothicaire - Enquêtes à la Cour",
+      "volume": 21,
+      "date": "2026-12-03",
+      "publisher": "Mana Books",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Mechanical Buddy Universe 4. Tome 4",
+      "series": "Mechanical Buddy Universe",
+      "volume": 4,
+      "date": "2026-12-03",
+      "publisher": "Ki-oon",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Mistinguette 17. Le club des secrets",
+      "series": "Mistinguette",
+      "volume": 17,
+      "date": "2026-12-03",
+      "publisher": "Jungle",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Mon Coloc est une Gameuse 9. Tome 9",
+      "series": "Mon Coloc est une Gameuse",
+      "volume": 9,
+      "date": "2026-12-03",
+      "publisher": "Delcourt",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Noblesse 8. Tome 8",
+      "series": "Noblesse",
+      "volume": 8,
+      "date": "2026-12-03",
+      "publisher": "Kbooks",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Orcs et Gobelins 34. Killrok",
+      "series": "Orcs et Gobelins",
+      "volume": 34,
+      "date": "2026-12-03",
+      "publisher": "Soleil",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Pantapolis 2. Détention",
+      "series": "Pantapolis",
+      "volume": 2,
+      "date": "2026-12-03",
+      "publisher": "Tabou",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Rai Rai Rai 4. Tome 4",
+      "series": "Rai Rai Rai",
+      "volume": 4,
+      "date": "2026-12-03",
+      "publisher": "Ki-oon",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Ranking of Kings 20. Tome 20",
+      "series": "Ranking of Kings",
+      "volume": 20,
+      "date": "2026-12-03",
+      "publisher": "Ki-oon",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Rhapsody in Red 5. Tome 5",
+      "series": "Rhapsody in Red",
+      "volume": 5,
+      "date": "2026-12-03",
+      "publisher": "Delcourt",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Sanda 11. Tome 11",
+      "series": "Sanda",
+      "volume": 11,
+      "date": "2026-12-03",
+      "publisher": "Ki-oon",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Sans expérience 8. Tome 8",
+      "series": "Sans expérience",
+      "volume": 8,
+      "date": "2026-12-03",
+      "publisher": "Delcourt",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Shinju 2. Tome 2",
+      "series": "Shinju",
+      "volume": 2,
+      "date": "2026-12-03",
+      "publisher": "Ki-oon",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Shinobi Undercover 4. Tome 4",
+      "series": "Shinobi Undercover",
+      "volume": 4,
+      "date": "2026-12-03",
+      "publisher": "Soleil",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "The Villainess turns the hourglass 4. Tome 4",
+      "series": "The Villainess turns the hourglass",
+      "volume": 4,
+      "date": "2026-12-03",
+      "publisher": "Kbooks",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Valkyrie Apocalypse - L'Affaire Jack l'Éventreur 5. Tome 5",
+      "series": "Valkyrie Apocalypse - L'Affaire Jack l'Éventreur",
+      "volume": 5,
+      "date": "2026-12-03",
+      "publisher": "Ki-oon",
       "isbn": ""
     },
     {
