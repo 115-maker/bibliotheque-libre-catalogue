@@ -3,15 +3,6 @@
   "items": [
     {
       "type": "manga",
-      "title": "From 5 to 9 - Nouvelle édition Vol.9 ５時から９時まで",
-      "series": "From 5 to 9 - Nouvelle édition",
-      "volume": 9,
-      "date": "2026-08-05",
-      "publisher": "",
-      "isbn": ""
-    },
-    {
-      "type": "manga",
       "title": "Kore Kaite Shine Vol.8 これ描いて死ね",
       "series": "Kore Kaite Shine",
       "volume": 8,
@@ -34,15 +25,6 @@
       "series": "Salaryman Z",
       "volume": 5,
       "date": "2026-08-05",
-      "publisher": "",
-      "isbn": ""
-    },
-    {
-      "type": "manga",
-      "title": "1/2 Prince - Édition Perfect Vol.3 1/2 王子",
-      "series": "1/2 Prince - Édition Perfect",
-      "volume": 3,
-      "date": "2026-08-12",
       "publisher": "",
       "isbn": ""
     },
@@ -120,15 +102,6 @@
     },
     {
       "type": "manga",
-      "title": "Etranger du Zéphyr (l') - Édition limitée Vol.6 春風のエトランゼ",
-      "series": "Etranger du Zéphyr (l') - Édition limitée",
-      "volume": 6,
-      "date": "2026-08-12",
-      "publisher": "",
-      "isbn": ""
-    },
-    {
-      "type": "manga",
       "title": "Hell Mode - Le premier invocateur Vol.6 ヘルモード ～やり込み好きのゲーマーは廃設定の異世界で無双する",
       "series": "Hell Mode - Le premier invocateur",
       "volume": 6,
@@ -140,15 +113,6 @@
       "type": "manga",
       "title": "Hidamari Ga Kikoeru - Au fil des saisons Vol.4 ひだまりが聴こえる 春夏秋冬",
       "series": "Hidamari Ga Kikoeru - Au fil des saisons",
-      "volume": 4,
-      "date": "2026-08-12",
-      "publisher": "",
-      "isbn": ""
-    },
-    {
-      "type": "manga",
-      "title": "Hidamari Ga Kikoeru - Au fil des saisons - Édition limitée Vol.4 ひだまりが聴こえる 春夏秋冬",
-      "series": "Hidamari Ga Kikoeru - Au fil des saisons - Édition limitée",
       "volume": 4,
       "date": "2026-08-12",
       "publisher": "",
@@ -185,15 +149,6 @@
       "type": "manga",
       "title": "Monster & Ghost Vol.3 モンスターアンドゴースト",
       "series": "Monster & Ghost",
-      "volume": 3,
-      "date": "2026-08-12",
-      "publisher": "",
-      "isbn": ""
-    },
-    {
-      "type": "manga",
-      "title": "Monster & Ghost - Édition limitée Vol.3 モンスターアンドゴースト",
-      "series": "Monster & Ghost - Édition limitée",
       "volume": 3,
       "date": "2026-08-12",
       "publisher": "",
@@ -786,33 +741,6 @@
     },
     {
       "type": "manga",
-      "title": "Doraemon - Nouvelle Édition Vol.3 ドラえもん",
-      "series": "Doraemon - Nouvelle Édition",
-      "volume": 3,
-      "date": "2026-10-02",
-      "publisher": "",
-      "isbn": ""
-    },
-    {
-      "type": "manga",
-      "title": "Doraemon - Nouvelle Édition Vol.2 ドラえもん",
-      "series": "Doraemon - Nouvelle Édition",
-      "volume": 2,
-      "date": "2026-10-02",
-      "publisher": "",
-      "isbn": ""
-    },
-    {
-      "type": "manga",
-      "title": "Doraemon - Nouvelle Édition Vol.1 ドラえもん",
-      "series": "Doraemon - Nouvelle Édition",
-      "volume": 1,
-      "date": "2026-10-02",
-      "publisher": "",
-      "isbn": ""
-    },
-    {
-      "type": "manga",
       "title": "Gamaran - Le tournoi ultime Vol.30 我間乱－修羅－",
       "series": "Gamaran - Le tournoi ultime",
       "volume": 30,
@@ -1056,15 +984,6 @@
     },
     {
       "type": "manga",
-      "title": "Kids on the slope - Nouvelle Édition Vol.3 坂道のアポロン",
-      "series": "Kids on the slope - Nouvelle Édition",
-      "volume": 3,
-      "date": "2026-11-04",
-      "publisher": "",
-      "isbn": ""
-    },
-    {
-      "type": "manga",
       "title": "Lore Olympus Vol.11",
       "series": "Lore Olympus",
       "volume": 11,
@@ -1185,15 +1104,6 @@
       "title": "Anyway, I'm falling in love with you Vol.12 どうせ、恋してしまうんだ。",
       "series": "Anyway, I'm falling in love with you",
       "volume": 12,
-      "date": "2026-12-02",
-      "publisher": "",
-      "isbn": ""
-    },
-    {
-      "type": "manga",
-      "title": "Arcane de l'aube (l') - Nouvelle édition Vol.5 黎明のアルカナ",
-      "series": "Arcane de l'aube (l') - Nouvelle édition",
-      "volume": 5,
       "date": "2026-12-02",
       "publisher": "",
       "isbn": ""
@@ -1374,15 +1284,6 @@
       "title": "Galaxias Vol.3 ガラクシアス",
       "series": "Galaxias",
       "volume": 3,
-      "date": "2026-12-02",
-      "publisher": "",
-      "isbn": ""
-    },
-    {
-      "type": "manga",
-      "title": "Haikyu !! - Les as du volley ball - Smash Édition Vol.17 ハイキュー!!",
-      "series": "Haikyu !! - Les as du volley ball - Smash Édition",
-      "volume": 17,
       "date": "2026-12-02",
       "publisher": "",
       "isbn": ""
@@ -2229,15 +2130,6 @@
       "title": "Mother's Contract Marriage Vol.2 엄마가 계약결혼 했다",
       "series": "Mother's Contract Marriage",
       "volume": 2,
-      "date": "2027-02-03",
-      "publisher": "",
-      "isbn": ""
-    },
-    {
-      "type": "manga",
-      "title": "Otaku Girls - Édition paillettes Vol.4 妄想少女オタク系",
-      "series": "Otaku Girls - Édition paillettes",
-      "volume": 4,
       "date": "2027-02-03",
       "publisher": "",
       "isbn": ""
