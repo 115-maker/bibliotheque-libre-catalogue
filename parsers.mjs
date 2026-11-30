@@ -45,17 +45,22 @@ export function parseMangaCalendar(html,year,month){
 const MONTH={janvier:1,fevrier:2,mars:3,avril:4,mai:5,juin:6,juillet:7,aout:8,septembre:9,octobre:10,novembre:11,decembre:12};
 export function parseBDCalendar(html,year,month){
  const doc=new DOMParser().parseFromString(html,'text/html'),out=[],seen=new Set();
- for(const a of doc.querySelectorAll('a[href*="/album/"]')){
-  const title=(a.textContent||'').replace(/\s+/g,' ').trim(),href=a.getAttribute('href')||'';
-  if(title.length<3||title.length>220||/\/album\/(?:manga|comic)/i.test(href))continue;
-  const body=parentText(a,/Album [àa] para[iî]tre le\s*\d{1,2}\s+\p{L}+\s+\d{4}/iu);
-  const match=body.match(/Album [àa] para[iî]tre le\s*(\d{1,2})\s+([a-zàâéèêëîïôûùüç]+)\s+(\d{4})/i);
-  if(!match)continue;
-  const monthNumber=MONTH[norm(match[2])];
-  const date=isoDate(+match[1],monthNumber,+match[3]);
-  if(date?.slice(0,7)!==[year,String(month).padStart(2,'0')].join('-'))continue;
-  const key=date+'|'+norm(title);if(seen.has(key))continue;seen.add(key);
-  out.push({type:'bd',title,date,publisher:''});
+ const acceptedMonth=[...Object.entries(MONTH)].find(([,v])=>v===month)?.[0];
+ for(const a of doc.querySelectorAll('a[href]')){
+  const href=a.getAttribute('href')||'';
+  const type=/\/album\/bd\/\d+-/i.test(href)?'bd':/\/album\/manga\/\d+-/i.test(href)?'manga':null;
+  if(!type)continue;
+  const title=(a.textContent||'').replace(/\s+/g,' ').trim();
+  if(title.length<3||title.length>220)continue;
+  const body=parentText(a,/Album\s+[àa]\s+para[iî]tre\s+le\s*(?:\d{1,2}\s+)?\p{L}+\s+\d{4}/iu,1800);
+  // Month-only dates are insufficient to claim an exact publication date.
+  const found=body.match(/Album\s+[àa]\s+para[iî]tre\s+le\s*(\d{1,2})\s+([a-zàâéèêëîïôûùüç]+)\s+(\d{4})/i);
+  if(!found)continue;
+  const date=isoDate(+found[1],MONTH[norm(found[2])],+found[3]);
+  if(date?.slice(0,7)!==[year,String(month).padStart(2,'0')].join('-')||!acceptedMonth)continue;
+  const key=type+'|'+date+'|'+norm(title);if(seen.has(key))continue;seen.add(key);
+  const publisher=(body.match(/Éditeur\s*:\s*([^<>]{2,90}?)(?:\s+Prix\s*:|$)/i)||[])[1]||'';
+  out.push({type,title,date,publisher:publisher.slice(0,90)});
  }
  return out;
 }
