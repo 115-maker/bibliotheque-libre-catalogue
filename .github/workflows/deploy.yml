@@ -1,0 +1,49 @@
+name: Publier le catalogue bibliographique
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: catalogue-public
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Construire un site public contenant seulement les métadonnées
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, pathlib, datetime
+          p=pathlib.Path('catalogue.json')
+          data=json.loads(p.read_text(encoding='utf-8'))
+          assert data['version']==1 and isinstance(data['items'],list) and data['items']
+          assert len(data['items'])<=1800 and p.stat().st_size<=650000
+          for item in data['items']:
+              assert set(item).issubset({'type','title','series','volume','date','publisher','isbn'})
+              assert item['type'] in ('bd','manga') and isinstance(item['volume'],int) and 1<=item['volume']<=500
+              datetime.date.fromisoformat(item['date'])
+              for key in ('title','series','publisher'):
+                  assert isinstance(item.get(key),str) and '<' not in item[key] and '>' not in item[key]
+          print('Public catalogue schema verified:',len(data['items']),'entries')
+          PY
+          mkdir -p dist
+          cp catalogue.json index.html dist/
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deployment
+        uses: actions/deploy-pages@v4
