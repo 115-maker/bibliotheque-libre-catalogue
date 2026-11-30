@@ -38,7 +38,7 @@ if(existsSync(folder))for(const name of readdirSync(folder)){
   const title=String(x.title||'').replace(/\s+/g,' ').trim();
   // Only accept explicit series + numbered tome; reject integral/special/collector variants.
   if(/\b(?:integrale|intégrale|hors[ -]s[eé]rie|coffret|collector|edition|édition)\b/i.test(title))continue;
-  const found=title.match(/^(.+?)\s*(?:[-:–—]\s*|\s+)(?:tome|vol(?:ume)?|livre)\s*0*(\d{1,3})(?:\b|\s|$)/i);
+  const found=title.match(/^(.+?)\s+\d{1,3}\.\s*(?:tome|volume|vol\.)\s*0*(\d{1,3})\b/i)||title.match(/^(.+?)\s*(?:[-:–—]\s*|\s+)(?:tome|vol(?:ume)?\.?|livre)\s*0*(\d{1,3})(?:\b|\s|$)/i)||title.match(/^(.+?)\s+(\d{1,3})\.\s+/);
   if(!found)continue;
   const series=found[1].trim().replace(/[-:–—\s]+$/,'');
   if(series.length<3)continue;
