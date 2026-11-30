@@ -2,6 +2,861 @@
   "version": 1,
   "items": [
     {
+      "type": "manga",
+      "title": "From 5 to 9 - Nouvelle édition Vol.9 ５時から９時まで",
+      "series": "From 5 to 9 - Nouvelle édition",
+      "volume": 9,
+      "date": "2026-08-05",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Kore Kaite Shine Vol.8 これ描いて死ね",
+      "series": "Kore Kaite Shine",
+      "volume": 8,
+      "date": "2026-08-05",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Saint Seiya - Episode G - Requiem Vol.3 聖闘士星矢 EPISODE.G レクイエム",
+      "series": "Saint Seiya - Episode G - Requiem",
+      "volume": 3,
+      "date": "2026-08-05",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Salaryman Z Vol.5 サラリーマンＺ",
+      "series": "Salaryman Z",
+      "volume": 5,
+      "date": "2026-08-05",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "1/2 Prince - Édition Perfect Vol.3 1/2 王子",
+      "series": "1/2 Prince - Édition Perfect",
+      "volume": 3,
+      "date": "2026-08-12",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "10 choses à faire avant mes 40 ans Vol.2 40歲以前想達成的10件事",
+      "series": "10 choses à faire avant mes 40 ans",
+      "volume": 2,
+      "date": "2026-08-12",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "7th Time Loop - The Villainess Enjoys a Carefree Life Vol.8 ループ7回目の悪役令嬢は、元敵国で自由気ままな花嫁生活を満喫する",
+      "series": "7th Time Loop - The Villainess Enjoys a Carefree Life",
+      "volume": 8,
+      "date": "2026-08-12",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "A Gatherer's Adventure in Isekai Vol.2 素材採取家の異世界旅行記",
+      "series": "A Gatherer's Adventure in Isekai",
+      "volume": 2,
+      "date": "2026-08-12",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "A Gatherer's Adventure in Isekai Vol.1 素材採取家の異世界旅行記",
+      "series": "A Gatherer's Adventure in Isekai",
+      "volume": 1,
+      "date": "2026-08-12",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "A Warrior Exiled by the Hero and His Lover Vol.4 経験値貯蓄でのんびり傷心旅行 ～勇者と恋人に追放された戦士の無自覚ざまぁ～",
+      "series": "A Warrior Exiled by the Hero and His Lover",
+      "volume": 4,
+      "date": "2026-08-12",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Demon Lord & One Room Hero Vol.10 Lv1魔王とワンルーム勇者",
+      "series": "Demon Lord & One Room Hero",
+      "volume": 10,
+      "date": "2026-08-12",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Dresseuse sans étoiles parcourt le monde (la) Vol.6 最弱テイマーはゴミ拾いの旅を始めました。",
+      "series": "Dresseuse sans étoiles parcourt le monde (la)",
+      "volume": 6,
+      "date": "2026-08-12",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Etranger du Zéphyr (l') Vol.6 春風のエトランゼ",
+      "series": "Etranger du Zéphyr (l')",
+      "volume": 6,
+      "date": "2026-08-12",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Etranger du Zéphyr (l') - Édition limitée Vol.6 春風のエトランゼ",
+      "series": "Etranger du Zéphyr (l') - Édition limitée",
+      "volume": 6,
+      "date": "2026-08-12",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Hell Mode - Le premier invocateur Vol.6 ヘルモード ～やり込み好きのゲーマーは廃設定の異世界で無双する",
+      "series": "Hell Mode - Le premier invocateur",
+      "volume": 6,
+      "date": "2026-08-12",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Hidamari Ga Kikoeru - Au fil des saisons Vol.4 ひだまりが聴こえる 春夏秋冬",
+      "series": "Hidamari Ga Kikoeru - Au fil des saisons",
+      "volume": 4,
+      "date": "2026-08-12",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Hidamari Ga Kikoeru - Au fil des saisons - Édition limitée Vol.4 ひだまりが聴こえる 春夏秋冬",
+      "series": "Hidamari Ga Kikoeru - Au fil des saisons - Édition limitée",
+      "volume": 4,
+      "date": "2026-08-12",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Higurashi - Le Sanglot des Cigales - Meguri Vol.5 ひぐらしのなく頃に巡",
+      "series": "Higurashi - Le Sanglot des Cigales - Meguri",
+      "volume": 5,
+      "date": "2026-08-12",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Kitayama et Minamiya Vol.5 北山くんと南谷くん",
+      "series": "Kitayama et Minamiya",
+      "volume": 5,
+      "date": "2026-08-12",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Mariée à ma meilleure amie Vol.4 女ともだちと結婚してみた。",
+      "series": "Mariée à ma meilleure amie",
+      "volume": 4,
+      "date": "2026-08-12",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Monster & Ghost Vol.3 モンスターアンドゴースト",
+      "series": "Monster & Ghost",
+      "volume": 3,
+      "date": "2026-08-12",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Monster & Ghost - Édition limitée Vol.3 モンスターアンドゴースト",
+      "series": "Monster & Ghost - Édition limitée",
+      "volume": 3,
+      "date": "2026-08-12",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "7 Fates - Chakho Vol.7 7 Fates: Chakho",
+      "series": "7 Fates - Chakho",
+      "volume": 7,
+      "date": "2026-09-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "A Couple of Cuckoos Vol.28 カッコウの許嫁",
+      "series": "A Couple of Cuckoos",
+      "volume": 28,
+      "date": "2026-09-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "À crocs à toi Vol.4 推しに甘噛み",
+      "series": "À crocs à toi",
+      "volume": 4,
+      "date": "2026-09-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "A Villainess for the Tyrant Vol.2 폭군에게는 악녀가 어울",
+      "series": "A Villainess for the Tyrant",
+      "volume": 2,
+      "date": "2026-09-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Ace of the Diamond Vol.8 ダイヤのA",
+      "series": "Ace of the Diamond",
+      "volume": 8,
+      "date": "2026-09-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Captain Tsubasa - Anime Comics - Junior Youth Arc Vol.2 キャプテン翼",
+      "series": "Captain Tsubasa - Anime Comics - Junior Youth Arc",
+      "volume": 2,
+      "date": "2026-09-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Cent vues d'Utagawa (Les) Vol.3 詩歌川百景",
+      "series": "Cent vues d'Utagawa (Les)",
+      "volume": 3,
+      "date": "2026-09-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Constellations Cruelles Vol.2 この恋を星には願わない",
+      "series": "Constellations Cruelles",
+      "volume": 2,
+      "date": "2026-09-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Four Knights of the Apocalypse Vol.22 黙示録の四騎士",
+      "series": "Four Knights of the Apocalypse",
+      "volume": 22,
+      "date": "2026-09-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Fungus and Iron Vol.1 菌と鉄",
+      "series": "Fungus and Iron",
+      "volume": 1,
+      "date": "2026-09-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Galaxias Vol.2 ガラクシアス",
+      "series": "Galaxias",
+      "volume": 2,
+      "date": "2026-09-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Ima Koi - Now, I’m in Love Vol.1 今、恋をしています。",
+      "series": "Ima Koi - Now, I’m in Love",
+      "volume": 1,
+      "date": "2026-09-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Inkya Gal Revolution ! Vol.2 陰キャギャルでもイキがりたい！",
+      "series": "Inkya Gal Revolution !",
+      "volume": 2,
+      "date": "2026-09-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Jungle Juice - Saison 2 Vol.2 정글쥬스",
+      "series": "Jungle Juice - Saison 2",
+      "volume": 2,
+      "date": "2026-09-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Mafia Nanny Vol.3",
+      "series": "Mafia Nanny",
+      "volume": 3,
+      "date": "2026-09-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Magical Girl Dandelion Vol.1 魔法少女ダンデライオン",
+      "series": "Magical Girl Dandelion",
+      "volume": 1,
+      "date": "2026-09-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Omniscient Reader's Viewpoint Vol.11 전지적 독자 시점",
+      "series": "Omniscient Reader's Viewpoint",
+      "volume": 11,
+      "date": "2026-09-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Rookie Hero Vol.2 正義の禄号",
+      "series": "Rookie Hero",
+      "volume": 2,
+      "date": "2026-09-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Rookie Hero Vol.1 正義の禄号",
+      "series": "Rookie Hero",
+      "volume": 1,
+      "date": "2026-09-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Rooster Fighter - Coq de Baston Vol.10 ニワトリ・ファイター",
+      "series": "Rooster Fighter - Coq de Baston",
+      "volume": 10,
+      "date": "2026-09-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Teenager Rampage Vol.1 青春爆走！",
+      "series": "Teenager Rampage",
+      "volume": 1,
+      "date": "2026-09-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "The Ogre's bride Vol.2 鬼の花嫁",
+      "series": "The Ogre's bride",
+      "volume": 2,
+      "date": "2026-09-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "The Shiunji Family Children Vol.8 紫雲寺家の子供たち",
+      "series": "The Shiunji Family Children",
+      "volume": 8,
+      "date": "2026-09-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Ultimate Exorcist Kiyoshi Vol.3 悪祓士のキヨシくん",
+      "series": "Ultimate Exorcist Kiyoshi",
+      "volume": 3,
+      "date": "2026-09-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "You are so cute Vol.7 ちょろくてかわいい君が好き",
+      "series": "You are so cute",
+      "volume": 7,
+      "date": "2026-09-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "008 Apprenti Espion Vol.23 君は008",
+      "series": "008 Apprenti Espion",
+      "volume": 23,
+      "date": "2026-09-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Dans la peau de Miwa Vol.10 ミワさんなりすます",
+      "series": "Dans la peau de Miwa",
+      "volume": 10,
+      "date": "2026-09-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Dragon & Caméléon Vol.7 龍とカメレオン",
+      "series": "Dragon & Caméléon",
+      "volume": 7,
+      "date": "2026-09-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Dragon Quest - The adventure of Dai Vol.15 ドラゴンクエスト",
+      "series": "Dragon Quest - The adventure of Dai",
+      "volume": 15,
+      "date": "2026-09-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Dragon Quest - The Adventure of Daï - The Hero Avan and the Dark Lord of Hellfire Vol.7 ドラゴンクエスト ダイの大冒険 勇者アバンと獄炎の魔王",
+      "series": "Dragon Quest - The Adventure of Daï - The Hero Avan and the Dark Lord of Hellfire",
+      "volume": 7,
+      "date": "2026-09-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Dungeon Reset Vol.10 던전 리셋",
+      "series": "Dungeon Reset",
+      "volume": 10,
+      "date": "2026-09-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Elden Ring - Le chemin vers l'Arbre-Monde Vol.11 ELDEN RING 黄金樹への道",
+      "series": "Elden Ring - Le chemin vers l'Arbre-Monde",
+      "volume": 11,
+      "date": "2026-09-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Fiancée du clan Kyougane (La) Vol.2 京兼家の花嫁",
+      "series": "Fiancée du clan Kyougane (La)",
+      "volume": 2,
+      "date": "2026-09-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Goblin Slayer Vol.17 ゴブリンスレイヤー",
+      "series": "Goblin Slayer",
+      "volume": 17,
+      "date": "2026-09-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Héros de la galaxie (les) Vol.32 銀河英雄伝説",
+      "series": "Héros de la galaxie (les)",
+      "volume": 32,
+      "date": "2026-09-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Ichi the Witch Vol.5 魔男のイチ",
+      "series": "Ichi the Witch",
+      "volume": 5,
+      "date": "2026-09-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Ippo - Saison 6 - The Fighting ! Vol.35 はじめの一歩",
+      "series": "Ippo - Saison 6 - The Fighting !",
+      "volume": 35,
+      "date": "2026-09-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "13e Piste (la) Vol.3 13回目の足跡",
+      "series": "13e Piste (la)",
+      "volume": 3,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Akane-banashi Vol.16 あかね噺",
+      "series": "Akane-banashi",
+      "volume": 16,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Anneau de Gygès (L') Vol.7 ギュゲスのふたり",
+      "series": "Anneau de Gygès (L')",
+      "volume": 7,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Apprenti de Lord Magear (L') Vol.4 ロードマギアの弟子",
+      "series": "Apprenti de Lord Magear (L')",
+      "volume": 4,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Carnets de l’apothicaire (les) - Enquêtes à la cour Vol.20 薬屋のひとりごと~猫猫の後宮謎解き手帳~",
+      "series": "Carnets de l’apothicaire (les) - Enquêtes à la cour",
+      "volume": 20,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "COSMOS Vol.3 コスモス",
+      "series": "COSMOS",
+      "volume": 3,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Diable s'habille en papa (Le) Vol.3 転生悪魔の最強勇者育成計画",
+      "series": "Diable s'habille en papa (Le)",
+      "volume": 3,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Isekai Munchkin Vol.7 異世界マンチキン ―HP1のままで最強最速ダンジョン攻略―",
+      "series": "Isekai Munchkin",
+      "volume": 7,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Kindergarten Wars Vol.16 幼稚園WARS",
+      "series": "Kindergarten Wars",
+      "volume": 16,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Metaphor: ReFantazio Vol.2 メタファー：リファンタジオ",
+      "series": "Metaphor: ReFantazio",
+      "volume": 2,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Mofusand - Requin-Miaou Vol.2 サメにゃん",
+      "series": "Mofusand - Requin-Miaou",
+      "volume": 2,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "My Dear Detective Vol.8 きみは謎解きのマシェリ",
+      "series": "My Dear Detective",
+      "volume": 8,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Otomo Vol.27",
+      "series": "Otomo",
+      "volume": 27,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Phantom Busters Vol.7 ファントムバスターズ",
+      "series": "Phantom Busters",
+      "volume": 7,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Quatre filles et une coloc Vol.2 ひとりで生きるはままならぬ",
+      "series": "Quatre filles et une coloc",
+      "volume": 2,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Reborn Goblin Vol.1 転生ゴブリンだけど質問ある？",
+      "series": "Reborn Goblin",
+      "volume": 1,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "SANDA Vol.10 SANDA",
+      "series": "SANDA",
+      "volume": 10,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Solo Leveling: Ragnarok Vol.22 나 혼자만 레벨업: 라그나로크",
+      "series": "Solo Leveling: Ragnarok",
+      "volume": 22,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Splatoon - La Contrée Clabousse Vol.8 Splatoon バンカラ",
+      "series": "Splatoon - La Contrée Clabousse",
+      "volume": 8,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Suicide Red Vol.2",
+      "series": "Suicide Red",
+      "volume": 2,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "The Broken Ring Vol.3 이 결혼은 어차피 망하게 되어있다",
+      "series": "The Broken Ring",
+      "volume": 3,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "The Bugle Call Vol.11 戦奏教室",
+      "series": "The Bugle Call",
+      "volume": 11,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "The Reborn Young Lord is an Assassin Vol.2 회귀한 공작가의 막내도련님은 암살자",
+      "series": "The Reborn Young Lord is an Assassin",
+      "volume": 2,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Übel Blatt II Vol.4 Übel Blatt Ⅱ 死せる王の騎士団",
+      "series": "Übel Blatt II",
+      "volume": 4,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Valkyrie Apocalypse Vol.27 終末のワルキューレ",
+      "series": "Valkyrie Apocalypse",
+      "volume": 27,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Villageois LVL 999 Vol.20 LV999の村人",
+      "series": "Villageois LVL 999",
+      "volume": 20,
+      "date": "2026-10-01",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Atom - The Beginning Vol.22 アトム ザ・ビギニング",
+      "series": "Atom - The Beginning",
+      "volume": 22,
+      "date": "2026-10-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Bâillements de l’après-midi Vol.3 午后のあくび",
+      "series": "Bâillements de l’après-midi",
+      "volume": 3,
+      "date": "2026-10-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Doraemon - Nouvelle Édition Vol.3 ドラえもん",
+      "series": "Doraemon - Nouvelle Édition",
+      "volume": 3,
+      "date": "2026-10-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Doraemon - Nouvelle Édition Vol.2 ドラえもん",
+      "series": "Doraemon - Nouvelle Édition",
+      "volume": 2,
+      "date": "2026-10-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Doraemon - Nouvelle Édition Vol.1 ドラえもん",
+      "series": "Doraemon - Nouvelle Édition",
+      "volume": 1,
+      "date": "2026-10-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Gamaran - Le tournoi ultime Vol.30 我間乱－修羅－",
+      "series": "Gamaran - Le tournoi ultime",
+      "volume": 30,
+      "date": "2026-10-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Hyouka Vol.8 氷菓",
+      "series": "Hyouka",
+      "volume": 8,
+      "date": "2026-10-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "No longer allowed in another world Vol.12 異世界失格",
+      "series": "No longer allowed in another world",
+      "volume": 12,
+      "date": "2026-10-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Rebuild The World Vol.15 リビルドワールド",
+      "series": "Rebuild The World",
+      "volume": 15,
+      "date": "2026-10-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Servant Beasts Vol.4 サーヴァント ビースト",
+      "series": "Servant Beasts",
+      "volume": 4,
+      "date": "2026-10-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
       "type": "bd",
       "title": "Les Aigles de Rome - Tome 9",
       "series": "Les Aigles de Rome",
@@ -9,6 +864,1527 @@
       "date": "2026-10-09",
       "publisher": "Dargaud",
       "isbn": "9782505142683"
+    },
+    {
+      "type": "manga",
+      "title": "A Couple of Cuckoos Vol.29 カッコウの許嫁",
+      "series": "A Couple of Cuckoos",
+      "volume": 29,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Amour est dans le thé (l') Vol.13 この恋、茶番につき!?",
+      "series": "Amour est dans le thé (l')",
+      "volume": 13,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "And Yet, You Are So Sweet Vol.13 なのに、千輝くんが甘すぎる。",
+      "series": "And Yet, You Are So Sweet",
+      "volume": 13,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Ao Ashi - Playmaker Vol.37 アオアシ",
+      "series": "Ao Ashi - Playmaker",
+      "volume": 37,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Autrice de ma destinée Vol.5 내 남자 주인공의 아내가 되었다",
+      "series": "Autrice de ma destinée",
+      "volume": 5,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Bleach - Deluxe Vol.2 ブリーチ",
+      "series": "Bleach - Deluxe",
+      "volume": 2,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Cantine de minuit (la) Vol.15 深夜食堂",
+      "series": "Cantine de minuit (la)",
+      "volume": 15,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Cats and Dragon Vol.6 猫と竜",
+      "series": "Cats and Dragon",
+      "volume": 6,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Chants du Cygne Noir (Les) Vol.2",
+      "series": "Chants du Cygne Noir (Les)",
+      "volume": 2,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Cherry Magic Vol.13 30歳まで童貞だと魔法使いになれるらしい",
+      "series": "Cherry Magic",
+      "volume": 13,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Clock Striker Vol.2",
+      "series": "Clock Striker",
+      "volume": 2,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Comment tuer la Vilaine Vol.7 악녀를 죽여 줘",
+      "series": "Comment tuer la Vilaine",
+      "volume": 7,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Constellations Cruelles Vol.3 この恋を星には願わない",
+      "series": "Constellations Cruelles",
+      "volume": 3,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Destiny Unchain Online Vol.4 Destiny Unchain Online 〜吸血鬼少女となって、やがて『赤の魔王』と呼ばれるようになりました〜",
+      "series": "Destiny Unchain Online",
+      "volume": 4,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Dragon Ball - Full Color - Freezer Vol.3 ドラゴンボール フルカラー",
+      "series": "Dragon Ball - Full Color - Freezer",
+      "volume": 3,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Everything About Himeru Kokoro Vol.4 古々路ひめるの全秘密",
+      "series": "Everything About Himeru Kokoro",
+      "volume": 4,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Filles d'Awajima (Les) Vol.3 淡島百景",
+      "series": "Filles d'Awajima (Les)",
+      "volume": 3,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Go for it, Nakamura ! Vol.1 ガンバレ! 中村くん!!",
+      "series": "Go for it, Nakamura !",
+      "volume": 1,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Iwamoto Senpai Vol.7 岩元先輩ノ推薦",
+      "series": "Iwamoto Senpai",
+      "volume": 7,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "K-Pop Demon Hunters Vol.2",
+      "series": "K-Pop Demon Hunters",
+      "volume": 2,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "K-Pop Demon Hunters Vol.1",
+      "series": "K-Pop Demon Hunters",
+      "volume": 1,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Kids on the slope - Nouvelle Édition Vol.3 坂道のアポロン",
+      "series": "Kids on the slope - Nouvelle Édition",
+      "volume": 3,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Lore Olympus Vol.11",
+      "series": "Lore Olympus",
+      "volume": 11,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Me & Roboco Vol.3 僕とロボコ",
+      "series": "Me & Roboco",
+      "volume": 3,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Mushoku Tensei - Le Magicien déchu Vol.2 無職転生 ～異世界行ったら本気だす～ 失意の魔術師編",
+      "series": "Mushoku Tensei - Le Magicien déchu",
+      "volume": 2,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "My Ex-husband's Mad Dog Vol.6 전남편의 미친개를 길들였다",
+      "series": "My Ex-husband's Mad Dog",
+      "volume": 6,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Nue's Exorcist Vol.12 鵺の陰陽師",
+      "series": "Nue's Exorcist",
+      "volume": 12,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Pays de Tanabata (Le) Vol.3 七夕の国",
+      "series": "Pays de Tanabata (Le)",
+      "volume": 3,
+      "date": "2026-11-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "7 chevaliers du royaume des Marronniers (les) Vol.7 マロニエ王国の七人の騎士",
+      "series": "7 chevaliers du royaume des Marronniers (les)",
+      "volume": 7,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "À crocs à toi 5. Tome 5",
+      "series": "À crocs à toi",
+      "volume": 5,
+      "date": "2026-12-02",
+      "publisher": "Akata",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "A Villainess for the Tyrant Vol.3 폭군에게는 악녀가 어울",
+      "series": "A Villainess for the Tyrant",
+      "volume": 3,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Air Gear Unlimited Vol.10 エア・ギア",
+      "series": "Air Gear Unlimited",
+      "volume": 10,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Angel Sanctuary - Pika Masterpiece Vol.4 天使禁猟区",
+      "series": "Angel Sanctuary - Pika Masterpiece",
+      "volume": 4,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Angel Sanctuary - Tokyo Chronos Vol.4 天使禁猟区ー東京クロノスー",
+      "series": "Angel Sanctuary - Tokyo Chronos",
+      "volume": 4,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Angel Sanctuary INT. Tome 4",
+      "series": "Angel Sanctuary INT.",
+      "volume": 4,
+      "date": "2026-12-02",
+      "publisher": "Pika",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Anyway, I'm falling in love with you Vol.12 どうせ、恋してしまうんだ。",
+      "series": "Anyway, I'm falling in love with you",
+      "volume": 12,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Arcane de l'aube (l') - Nouvelle édition Vol.5 黎明のアルカナ",
+      "series": "Arcane de l'aube (l') - Nouvelle édition",
+      "volume": 5,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Astérix (Albums des films) 11. Le royaume de Nubie",
+      "series": "Astérix (Albums des films)",
+      "volume": 11,
+      "date": "2026-12-02",
+      "publisher": "Albert René",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Au Grand Air Vol.15 ゆるキャン△",
+      "series": "Au Grand Air",
+      "volume": 15,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Battle Game in 5 Seconds Vol.27 出会って5秒でバトル",
+      "series": "Battle Game in 5 Seconds",
+      "volume": 27,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Bête du Roi (La) Vol.5 王の獣",
+      "series": "Bête du Roi (La)",
+      "volume": 5,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Bibliophile Princess Vol.11 虫かぶり姫",
+      "series": "Bibliophile Princess",
+      "volume": 11,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Bless Vol.8 ブレス",
+      "series": "Bless",
+      "volume": 8,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Blue Lock Vol.36 ブルーロック",
+      "series": "Blue Lock",
+      "volume": 36,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Blue Period 19. Tome 19",
+      "series": "Blue Period",
+      "volume": 19,
+      "date": "2026-12-02",
+      "publisher": "Pika",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Cent vues d'Utagawa (Les) Vol.4 詩歌川百景",
+      "series": "Cent vues d'Utagawa (Les)",
+      "volume": 4,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Chiruran Vol.29 ちるらん 新撰組鎮魂歌",
+      "series": "Chiruran",
+      "volume": 29,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Classroom for heroes Vol.22 英雄教室",
+      "series": "Classroom for heroes",
+      "volume": 22,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Comment en finir avec son ex Vol.5 往生際の意味を知れ!",
+      "series": "Comment en finir avec son ex",
+      "volume": 5,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Couche est pleine (La) Vol.4 ママはテンパリスト",
+      "series": "Couche est pleine (La)",
+      "volume": 4,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Dead Rock Vol.6 Dead Rock - デッドロック",
+      "series": "Dead Rock",
+      "volume": 6,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Disney - Twisted-Wonderland - La Maison Savanaclaw Vol.3 Disney Twisted-Wonderland The Comic Episode of Savanaclaw",
+      "series": "Disney - Twisted-Wonderland - La Maison Savanaclaw",
+      "volume": 3,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Earth Expansion Vol.4 地球膨張",
+      "series": "Earth Expansion",
+      "volume": 4,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Fairy Tail - 100 Years Quest Vol.23 FAIRY TAIL続編",
+      "series": "Fairy Tail - 100 Years Quest",
+      "volume": 23,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Fall in love, False Angels Vol.5 恋せよまやかし天使ども",
+      "series": "Fall in love, False Angels",
+      "volume": 5,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Fungus and Iron Vol.2 菌と鉄",
+      "series": "Fungus and Iron",
+      "volume": 2,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Galaxias Vol.3 ガラクシアス",
+      "series": "Galaxias",
+      "volume": 3,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Haikyu !! - Les as du volley ball - Smash Édition Vol.17 ハイキュー!!",
+      "series": "Haikyu !! - Les as du volley ball - Smash Édition",
+      "volume": 17,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Honey Lemon Soda Vol.18 ハニーレモンソーダ",
+      "series": "Honey Lemon Soda",
+      "volume": 18,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "How I Married an Amagami Sister Vol.22 甘神さんちの縁結び",
+      "series": "How I Married an Amagami Sister",
+      "volume": 22,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Iruma à l’école des démons Vol.37 魔入りました!入間くん",
+      "series": "Iruma à l’école des démons",
+      "volume": 37,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Je suis un assassin (et je surpasse le héros) Vol.7 暗殺者である俺のステータスが勇者よりも明らかに強いのだが",
+      "series": "Je suis un assassin (et je surpasse le héros)",
+      "volume": 7,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Je suis un assassin (et je surpasse le héros) - Manga Box Vol.1 暗殺者である俺のステータスが勇者よりも明らかに強いのだが",
+      "series": "Je suis un assassin (et je surpasse le héros) - Manga Box",
+      "volume": 1,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Kaijin Fugeki Vol.8 灰仭巫覡",
+      "series": "Kaijin Fugeki",
+      "volume": 8,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Kaijin Fugeki - Kindled Spirits 8. Tome 8",
+      "series": "Kaijin Fugeki - Kindled Spirits",
+      "volume": 8,
+      "date": "2026-12-02",
+      "publisher": "Pika",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Kill Blue Vol.13 キルアオ",
+      "series": "Kill Blue",
+      "volume": 13,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Komi cherche ses mots Vol.28 古見さんは、コミュ症です。",
+      "series": "Komi cherche ses mots",
+      "volume": 28,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "La couche est pleine 4. Tome 4",
+      "series": "La couche est pleine",
+      "volume": 4,
+      "date": "2026-12-02",
+      "publisher": "Akata",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Les 7 Chevaliers du Royaume des Marronniers 7. Tome 7",
+      "series": "Les 7 Chevaliers du Royaume des Marronniers",
+      "volume": 7,
+      "date": "2026-12-02",
+      "publisher": "Akata",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Love Potion - La sorcière mal-aimée Vol.2 どうも、好きな人に惚れ薬を依頼された魔女です。",
+      "series": "Love Potion - La sorcière mal-aimée",
+      "volume": 2,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Mad (Yusuke Otori) 5. Tome 5",
+      "series": "Mad (Yusuke Otori)",
+      "volume": 5,
+      "date": "2026-12-02",
+      "publisher": "Crunchyroll",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Marriage of convenience 6. Tome 6",
+      "series": "Marriage of convenience",
+      "volume": 6,
+      "date": "2026-12-02",
+      "publisher": "Pika",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Marriage of Convenience / Mariés sous conditions Vol.6 결혼장사",
+      "series": "Marriage of Convenience / Mariés sous conditions",
+      "volume": 6,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Master Villainess L'invincible! - La vilaine est une maître invincible Vol.2 무협지 악녀인데 내가 제일 쎄!",
+      "series": "Master Villainess L'invincible! - La vilaine est une maître invincible",
+      "volume": 2,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Medusa Vol.4 メドゥーサ",
+      "series": "Medusa",
+      "volume": 4,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Miss Fantasmes Vol.8 妄想ショウジョ",
+      "series": "Miss Fantasmes",
+      "volume": 8,
+      "date": "2026-12-02",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "My Sweet Boy 6. Tome 6",
+      "series": "My Sweet Boy",
+      "volume": 6,
+      "date": "2026-12-02",
+      "publisher": "Akata",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Nano Machine 5. Tome 5",
+      "series": "Nano Machine",
+      "volume": 5,
+      "date": "2026-12-02",
+      "publisher": "Pika",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Not Just a Pretty Face 7. Tome 7",
+      "series": "Not Just a Pretty Face",
+      "volume": 7,
+      "date": "2026-12-02",
+      "publisher": "Akata",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "OddTaxi 4. Tome 4",
+      "series": "OddTaxi",
+      "volume": 4,
+      "date": "2026-12-02",
+      "publisher": "Nobi Nobi",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "One Piece 114. L'incident de God Valley",
+      "series": "One Piece",
+      "volume": 114,
+      "date": "2026-12-02",
+      "publisher": "Glénat",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Principal 4. Tome 4",
+      "series": "Principal",
+      "volume": 4,
+      "date": "2026-12-02",
+      "publisher": "Akata",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Shimazaki in the Land of Peace 6. Tome 6",
+      "series": "Shimazaki in the Land of Peace",
+      "volume": 6,
+      "date": "2026-12-02",
+      "publisher": "Pika",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Smile ! 9. Tome 9",
+      "series": "Smile !",
+      "volume": 9,
+      "date": "2026-12-02",
+      "publisher": "Mangetsu",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Teacher in the Destruction Classroom 8. Tome 8",
+      "series": "Teacher in the Destruction Classroom",
+      "volume": 8,
+      "date": "2026-12-02",
+      "publisher": "Nobi Nobi",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "The Lost Signal and This Communication 11. Tome 11",
+      "series": "The Lost Signal and This Communication",
+      "volume": 11,
+      "date": "2026-12-02",
+      "publisher": "Mangetsu",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Twisted-Wonderland - La Maison Savanaclaw 3. Tome 3",
+      "series": "Twisted-Wonderland - La Maison Savanaclaw",
+      "volume": 3,
+      "date": "2026-12-02",
+      "publisher": "Nobi Nobi",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Unsung Hero 4. Tome 4",
+      "series": "Unsung Hero",
+      "volume": 4,
+      "date": "2026-12-02",
+      "publisher": "Nobi Nobi",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Versus 7. Tome 7",
+      "series": "Versus",
+      "volume": 7,
+      "date": "2026-12-02",
+      "publisher": "Pika",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Wind Breaker 25. Tome 25",
+      "series": "Wind Breaker",
+      "volume": 25,
+      "date": "2026-12-02",
+      "publisher": "Pika",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "You're my Soulmate 8. Tome 8",
+      "series": "You're my Soulmate",
+      "volume": 8,
+      "date": "2026-12-02",
+      "publisher": "Pika",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "404 Démons Vol.7 四百四鬼",
+      "series": "404 Démons",
+      "volume": 7,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Ace of the Diamond Vol.9 ダイヤのA",
+      "series": "Ace of the Diamond",
+      "volume": 9,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Agents of the Four Seasons Vol.5 春夏秋冬代行者 春の舞",
+      "series": "Agents of the Four Seasons",
+      "volume": 5,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Ao Ashi - Playmaker Vol.38 アオアシ",
+      "series": "Ao Ashi - Playmaker",
+      "volume": 38,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Beast King and Medicinal Herb Vol.8 獣王と薬草",
+      "series": "Beast King and Medicinal Herb",
+      "volume": 8,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Cats and Dragon Vol.7 猫と竜",
+      "series": "Cats and Dragon",
+      "volume": 7,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "De neige et d'encre Vol.9 雪と墨",
+      "series": "De neige et d'encre",
+      "volume": 9,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Destin de la Princesse Sirène (Le) Vol.3 ミオの名のもとに",
+      "series": "Destin de la Princesse Sirène (Le)",
+      "volume": 3,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Destiny Unchain Online Vol.5 Destiny Unchain Online 〜吸血鬼少女となって、やがて『赤の魔王』と呼ばれるようになりました〜",
+      "series": "Destiny Unchain Online",
+      "volume": 5,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Dragon Ball - Full Color - Freezer Vol.4 ドラゴンボール フルカラー",
+      "series": "Dragon Ball - Full Color - Freezer",
+      "volume": 4,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Fire Ball Vol.1 ファイヤーボール",
+      "series": "Fire Ball",
+      "volume": 1,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Four Knights of the Apocalypse Vol.23 黙示録の四騎士",
+      "series": "Four Knights of the Apocalypse",
+      "volume": 23,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Freaking Romance Vol.4",
+      "series": "Freaking Romance",
+      "volume": 4,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Hero Organization Vol.4 英雄機関",
+      "series": "Hero Organization",
+      "volume": 4,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "I'm the Queen in this Life Vol.4 언니, 이번 생엔 내가 왕비야",
+      "series": "I'm the Queen in this Life",
+      "volume": 4,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Ikusa no Ko - La légende d'Oda Nobunaga Vol.13 いくさの子 織田三郎信長伝",
+      "series": "Ikusa no Ko - La légende d'Oda Nobunaga",
+      "volume": 13,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Il Divino Vol.3 片翼のミケランジェロ",
+      "series": "Il Divino",
+      "volume": 3,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Ima Koi - Now, I’m in Love Vol.2 今、恋をしています。",
+      "series": "Ima Koi - Now, I’m in Love",
+      "volume": 2,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Immortalité et Châtiment Vol.8 不死と罰",
+      "series": "Immortalité et Châtiment",
+      "volume": 8,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Kingdom of Quartz Vol.5 クオーツの王国",
+      "series": "Kingdom of Quartz",
+      "volume": 5,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Make A Girl Vol.1 メイクアガール",
+      "series": "Make A Girl",
+      "volume": 1,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "MARRIAGETOXIN Vol.16 マリッジトキシン",
+      "series": "MARRIAGETOXIN",
+      "volume": 16,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Miyabichi no Onmyôji - L'Exorciste hérétique Vol.7 雅血の陰陽師",
+      "series": "Miyabichi no Onmyôji - L'Exorciste hérétique",
+      "volume": 7,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Mushoku Tensei - Le Magicien déchu Vol.3 無職転生 ～異世界行ったら本気だす～ 失意の魔術師編",
+      "series": "Mushoku Tensei - Le Magicien déchu",
+      "volume": 3,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Omniscient Reader's Viewpoint Vol.12 전지적 독자 시점",
+      "series": "Omniscient Reader's Viewpoint",
+      "volume": 12,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Racaille de bibliothèque Vol.10 税金で買った本",
+      "series": "Racaille de bibliothèque",
+      "volume": 10,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Rave - The Groove Adventure Vol.16 Rave - レイヴ",
+      "series": "Rave - The Groove Adventure",
+      "volume": 16,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Ryukyu Buccaneer Vol.2 琉球バッカニア",
+      "series": "Ryukyu Buccaneer",
+      "volume": 2,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Sakamoto Days Vol.24 サカモトデイズ",
+      "series": "Sakamoto Days",
+      "volume": 24,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Snowball Earth Vol.8 スノウボールアース",
+      "series": "Snowball Earth",
+      "volume": 8,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Sous la pluie avec toi Vol.8 雨と君と",
+      "series": "Sous la pluie avec toi",
+      "volume": 8,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Sword Art Online – Re:Aincrad Vol.3 ソードアート・オンライン Re:Aincrad",
+      "series": "Sword Art Online – Re:Aincrad",
+      "volume": 3,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Tani & Suzuki - You and I are polar opposites Vol.7 正反対な君と僕",
+      "series": "Tani & Suzuki - You and I are polar opposites",
+      "volume": 7,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "The Ogre's bride Vol.4 鬼の花嫁",
+      "series": "The Ogre's bride",
+      "volume": 4,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Triage X Vol.31 トリアージX",
+      "series": "Triage X",
+      "volume": 31,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Usagi Yojimbo Vol.34 兎用心棒",
+      "series": "Usagi Yojimbo",
+      "volume": 34,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Wistoria - Wand and Sword Vol.15 杖と剣のウィストリア",
+      "series": "Wistoria - Wand and Sword",
+      "volume": 15,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "World trigger Vol.29 ワールドトリガー",
+      "series": "World trigger",
+      "volume": 29,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Âme du dragon (L') Vol.5 竜送りのイサギ",
+      "series": "Âme du dragon (L')",
+      "volume": 5,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Amour est dans le thé (l') Vol.14 この恋、茶番につき!?",
+      "series": "Amour est dans le thé (l')",
+      "volume": 14,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Anyway, I'm falling in love with you Vol.13 どうせ、恋してしまうんだ。",
+      "series": "Anyway, I'm falling in love with you",
+      "volume": 13,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Astro Royale Vol.6 願いのアストロ",
+      "series": "Astro Royale",
+      "volume": 6,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Bienvenue chez les Usami Vol.2 転がる姉弟",
+      "series": "Bienvenue chez les Usami",
+      "volume": 2,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Blue Lock Vol.37 ブルーロック",
+      "series": "Blue Lock",
+      "volume": 37,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Choujin X Vol.14 超人Ｘ",
+      "series": "Choujin X",
+      "volume": 14,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Deep 3 Vol.13 ディープスリー",
+      "series": "Deep 3",
+      "volume": 13,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Deep Insanity NIRVANA Vol.2 ディープ インサニティー NIRVANA",
+      "series": "Deep Insanity NIRVANA",
+      "volume": 2,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Demoiselle Lapine et le grand méchant Léopard Vol.9 토끼와 흑표범의 공생관계",
+      "series": "Demoiselle Lapine et le grand méchant Léopard",
+      "volume": 9,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Doomsday War -Rekkyô Sensen- Vol.8 列強戦線",
+      "series": "Doomsday War -Rekkyô Sensen",
+      "volume": 8,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Été qu'on n'a jamais quitté (L') Vol.3 8月31日のロングサマー",
+      "series": "Été qu'on n'a jamais quitté (L')",
+      "volume": 3,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Fille si féline (Une) Vol.6 となりの猫と恋知らず",
+      "series": "Fille si féline (Une)",
+      "volume": 6,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Freya - L'ombre du prince Vol.13 偽りのフレイヤ",
+      "series": "Freya - L'ombre du prince",
+      "volume": 13,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Gachiakuta Vol.19 ガチアクタ",
+      "series": "Gachiakuta",
+      "volume": 19,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Honey Lemon Soda Vol.19 ハニーレモンソーダ",
+      "series": "Honey Lemon Soda",
+      "volume": 19,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Iruma à l’école des démons Vol.38 魔入りました!入間くん",
+      "series": "Iruma à l’école des démons",
+      "volume": 38,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Kiss Me Kitty Vol.5 猫とキス",
+      "series": "Kiss Me Kitty",
+      "volume": 5,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Komi cherche ses mots Vol.29 古見さんは、コミュ症です。",
+      "series": "Komi cherche ses mots",
+      "volume": 29,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Lights, Drag, Action ! Vol.2",
+      "series": "Lights, Drag, Action !",
+      "volume": 2,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Love Potion - La sorcière mal-aimée Vol.3 どうも、好きな人に惚れ薬を依頼された魔女です。",
+      "series": "Love Potion - La sorcière mal-aimée",
+      "volume": 3,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Mon amie des ténèbres Vol.22 事情を知らない転校生がグイグイくる。",
+      "series": "Mon amie des ténèbres",
+      "volume": 22,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Mother's Contract Marriage Vol.2 엄마가 계약결혼 했다",
+      "series": "Mother's Contract Marriage",
+      "volume": 2,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Otaku Girls - Édition paillettes Vol.4 妄想少女オタク系",
+      "series": "Otaku Girls - Édition paillettes",
+      "volume": 4,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Overgeared Vol.8 템빨",
+      "series": "Overgeared",
+      "volume": 8,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Planetarium Ghost Travel Vol.5 星旅少年 -Planetarium ghost travel-",
+      "series": "Planetarium Ghost Travel",
+      "volume": 5,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Premier amour de Nezumi (Le) Vol.7 ねずみの初恋",
+      "series": "Premier amour de Nezumi (Le)",
+      "volume": 7,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Quatre frères Yuzuki (les) Vol.19 柚木さんちの四兄弟",
+      "series": "Quatre frères Yuzuki (les)",
+      "volume": 19,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Revanche du limier des Baskerville (La) Vol.6 철혈검가 사냥개의 회귀",
+      "series": "Revanche du limier des Baskerville (La)",
+      "volume": 6,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Saint Seiya - Episode G - Requiem Vol.6 聖闘士星矢 EPISODE.G レクイエム",
+      "series": "Saint Seiya - Episode G - Requiem",
+      "volume": 6,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Shangri-La Frontier Vol.23 シャングリラ・フロンティア～クソゲーハンター、神ゲーに挑まんとす～",
+      "series": "Shangri-La Frontier",
+      "volume": 23,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Shiba Inu Rooms Vol.6 シバつき物件",
+      "series": "Shiba Inu Rooms",
+      "volume": 6,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Shin Tokyo Vol.6 深東京",
+      "series": "Shin Tokyo",
+      "volume": 6,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Sukima Vol.4 隙間",
+      "series": "Sukima",
+      "volume": 4,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "The Regalia of the Underdog Vol.3 かませ犬の王冠",
+      "series": "The Regalia of the Underdog",
+      "volume": 3,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Vavam Vampire Vol.10 ババンババンバンバンパイア",
+      "series": "Vavam Vampire",
+      "volume": 10,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Viral Hit Vol.8 싸움독학",
+      "series": "Viral Hit",
+      "volume": 8,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Voie de l'Assassin (La) Vol.5 半蔵の門",
+      "series": "Voie de l'Assassin (La)",
+      "volume": 5,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Wind Breaker Vol.26 ウィンドブレイカー",
+      "series": "Wind Breaker",
+      "volume": 26,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "You Rock Me Vol.7 むせるくらいの愛をあげる",
+      "series": "You Rock Me",
+      "volume": 7,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
     }
   ]
 }
