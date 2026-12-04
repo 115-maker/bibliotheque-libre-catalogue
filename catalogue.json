@@ -2469,6 +2469,15 @@
     },
     {
       "type": "manga",
+      "title": "Ace of Diamond 9. Tome 9",
+      "series": "Ace of Diamond",
+      "volume": 9,
+      "date": "2027-01-06",
+      "publisher": "Mangetsu",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
       "title": "Ace of the Diamond Vol.9 ダイヤのA",
       "series": "Ace of the Diamond",
       "volume": 9,
@@ -2523,11 +2532,56 @@
     },
     {
       "type": "bd",
+      "title": "Boulard 9. En mode boulot",
+      "series": "Boulard",
+      "volume": 9,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
       "title": "Boule & Bill (Dès 2000) 5. Bulles et Bill",
       "series": "Boule & Bill (Dès 2000)",
       "volume": 5,
       "date": "2027-01-06",
       "publisher": "Dupuis",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Boule & Bill (Dès 2000) 17. Ce coquin de cocker",
+      "series": "Boule & Bill (Dès 2000)",
+      "volume": 17,
+      "date": "2027-01-06",
+      "publisher": "Dupuis",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Camomille et les chevaux 12. Toujours en vacances",
+      "series": "Camomille et les chevaux",
+      "volume": 12,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Camomille et les chevaux 6. Vif comme l'éclair",
+      "series": "Camomille et les chevaux",
+      "volume": 6,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Cath & son chat 5. Tome 5",
+      "series": "Cath & son chat",
+      "volume": 5,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
       "isbn": ""
     },
     {
@@ -2537,6 +2591,33 @@
       "volume": 7,
       "date": "2027-01-06",
       "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Cédric 10. Gâteau-surprise",
+      "series": "Cédric",
+      "volume": 10,
+      "date": "2027-01-06",
+      "publisher": "Dupuis",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Cédric 20. J'ai fini !",
+      "series": "Cédric",
+      "volume": 20,
+      "date": "2027-01-06",
+      "publisher": "Dupuis",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Dad 2. Secrets de famille",
+      "series": "Dad",
+      "volume": 2,
+      "date": "2027-01-06",
+      "publisher": "Dupuis",
       "isbn": ""
     },
     {
@@ -2576,6 +2657,15 @@
       "isbn": ""
     },
     {
+      "type": "bd",
+      "title": "Elsbeth 1. La malédiction du Beau silence",
+      "series": "Elsbeth",
+      "volume": 1,
+      "date": "2027-01-06",
+      "publisher": "Le Lombard",
+      "isbn": ""
+    },
+    {
       "type": "manga",
       "title": "Fire Ball Vol.1 ファイヤーボール",
       "series": "Fire Ball",
@@ -2600,6 +2690,33 @@
       "volume": 4,
       "date": "2027-01-06",
       "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Game Over 4. Oups !",
+      "series": "Game Over",
+      "volume": 4,
+      "date": "2027-01-06",
+      "publisher": "Dupuis",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Gaston (Édition 2018) 5. Gaffes à gogo",
+      "series": "Gaston (Édition 2018)",
+      "volume": 5,
+      "date": "2027-01-06",
+      "publisher": "Dupuis",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Gaston (Édition 2018) 12. Le cas Lagaffe",
+      "series": "Gaston (Édition 2018)",
+      "volume": 12,
+      "date": "2027-01-06",
+      "publisher": "Dupuis",
       "isbn": ""
     },
     {
@@ -2657,6 +2774,15 @@
       "isbn": ""
     },
     {
+      "type": "bd",
+      "title": "Kid Paddle 7. Waterminator",
+      "series": "Kid Paddle",
+      "volume": 7,
+      "date": "2027-01-06",
+      "publisher": "Dupuis",
+      "isbn": ""
+    },
+    {
       "type": "manga",
       "title": "Kingdom of Quartz Vol.5 クオーツの王国",
       "series": "Kingdom of Quartz",
@@ -2666,12 +2792,93 @@
       "isbn": ""
     },
     {
+      "type": "bd",
+      "title": "L'Agent 212 17. Poulet sans selle",
+      "series": "L'Agent 212",
+      "volume": 17,
+      "date": "2027-01-06",
+      "publisher": "Dupuis",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "L'Agent 212 24. Agent de poche",
+      "series": "L'Agent 212",
+      "volume": 24,
+      "date": "2027-01-06",
+      "publisher": "Dupuis",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "L'Élève Ducobu 17. Silence, on copie!",
+      "series": "L'Élève Ducobu",
+      "volume": 17,
+      "date": "2027-01-06",
+      "publisher": "Le Lombard",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "L'Élève Ducobu 26. Votez Ducobu !",
+      "series": "L'Élève Ducobu",
+      "volume": 26,
+      "date": "2027-01-06",
+      "publisher": "Le Lombard",
+      "isbn": ""
+    },
+    {
       "type": "manga",
       "title": "Le destin de la princesse sirène 3. Tome 3",
       "series": "Le destin de la princesse sirène",
       "volume": 3,
       "date": "2027-01-06",
       "publisher": "Nobi Nobi",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Le Monde de Charline 2. Tome 2",
+      "series": "Le Monde de Charline",
+      "volume": 2,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Le petit Spirou présente... 1. Mon prof de gym",
+      "series": "Le petit Spirou présente...",
+      "volume": 1,
+      "date": "2027-01-06",
+      "publisher": "Dupuis",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Léonard 12. Trait de génie",
+      "series": "Léonard",
+      "volume": 12,
+      "date": "2027-01-06",
+      "publisher": "Le Lombard",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Les Dinosaures en bande dessinée 1. Tome 1",
+      "series": "Les Dinosaures en bande dessinée",
+      "volume": 1,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Les Enquêtes de Violette 1. top humour",
+      "series": "Les Enquêtes de Violette",
+      "volume": 1,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
       "isbn": ""
     },
     {
@@ -3453,6 +3660,15 @@
       "title": "One Piece Magazine Vol.16 ワンピース",
       "series": "One Piece Magazine",
       "volume": 16,
+      "date": "2027-03-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Petite faiseuse de livres (la) - Partie 2 Vol.12 本好きの下剋上 ～司書になるためには手段を選んでいられません～ 第二部 「本のためなら巫女になる！",
+      "series": "Petite faiseuse de livres (la) - Partie 2",
+      "volume": 12,
       "date": "2027-03-03",
       "publisher": "",
       "isbn": ""
