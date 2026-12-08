@@ -2360,6 +2360,15 @@
       "isbn": ""
     },
     {
+      "type": "bd",
+      "title": "La folie des lucioles 6. Réincarnation",
+      "series": "La folie des lucioles",
+      "volume": 6,
+      "date": "2026-12-15",
+      "publisher": "Les Mondes Invisibles",
+      "isbn": ""
+    },
+    {
       "type": "manga",
       "title": "The Condemned Villainess Goes Back in Time 4. Tome 4",
       "series": "The Condemned Villainess Goes Back in Time",
@@ -3480,6 +3489,15 @@
       "title": "Fleurs & Dragons Vol.4 ひとりぼっちの花娘は檻の中の竜騎士に恋願う",
       "series": "Fleurs & Dragons",
       "volume": 4,
+      "date": "2027-02-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Jeu de la mort (le) Vol.19 墜落JKと廃人教師",
+      "series": "Jeu de la mort (le)",
+      "volume": 19,
       "date": "2027-02-04",
       "publisher": "",
       "isbn": ""
