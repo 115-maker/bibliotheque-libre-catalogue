@@ -2910,6 +2910,33 @@
     },
     {
       "type": "bd",
+      "title": "Les Fondus de moto 13. Tome 1",
+      "series": "Les Fondus de moto",
+      "volume": 1,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Les Fondus de moto 2. top humour",
+      "series": "Les Fondus de moto",
+      "volume": 2,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Les Foot Maniacs 2. Tome 2",
+      "series": "Les Foot Maniacs",
+      "volume": 2,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
       "title": "Les Pompiers 22. Le petit binôme en mousse",
       "series": "Les Pompiers",
       "volume": 22,
@@ -3886,6 +3913,33 @@
       "series": "Faraway Paladin",
       "volume": 15,
       "date": "2027-03-11",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Pétales de réincarnation Vol.23 リィンカーネーションの花弁",
+      "series": "Pétales de réincarnation",
+      "volume": 23,
+      "date": "2027-03-11",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "A Couple of Cuckoos Vol.31 カッコウの許嫁",
+      "series": "A Couple of Cuckoos",
+      "volume": 31,
+      "date": "2027-03-17",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Angel Sanctuary - Pika Masterpiece Vol.5 天使禁猟区",
+      "series": "Angel Sanctuary - Pika Masterpiece",
+      "volume": 5,
+      "date": "2027-03-17",
       "publisher": "",
       "isbn": ""
     }
