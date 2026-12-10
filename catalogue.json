@@ -2334,6 +2334,15 @@
     },
     {
       "type": "manga",
+      "title": "Monster Musume - Everyday Life with Monster Girls 20. Le lait des ténèbres",
+      "series": "Monster Musume - Everyday Life with Monster Girls",
+      "volume": 20,
+      "date": "2026-12-11",
+      "publisher": "Ototo",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
       "title": "Sasaki et Peeps 6. Tome 6",
       "series": "Sasaki et Peeps",
       "volume": 6,
@@ -2937,9 +2946,126 @@
     },
     {
       "type": "bd",
+      "title": "Les Foot Maniacs 22. top humour",
+      "series": "Les Foot Maniacs",
+      "volume": 22,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Les Gendarmes 1. Flagrant délire !",
+      "series": "Les Gendarmes",
+      "volume": 1,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Les Gendarmes 5. Souriez, vous êtes flashés !",
+      "series": "Les Gendarmes",
+      "volume": 5,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Les insectes en bande dessinée 3. top humour",
+      "series": "Les insectes en bande dessinée",
+      "volume": 3,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Les Nombrils 1. Pour qui tu te prends ?",
+      "series": "Les Nombrils",
+      "volume": 1,
+      "date": "2027-01-06",
+      "publisher": "Dupuis",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Les Petits Mythos 11. Crète party",
+      "series": "Les Petits Mythos",
+      "volume": 11,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Les Petits Mythos 12. Hermès conditionné",
+      "series": "Les Petits Mythos",
+      "volume": 12,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
       "title": "Les Pompiers 22. Le petit binôme en mousse",
       "series": "Les Pompiers",
       "volume": 22,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Les Pompiers 23. Le coup du lapin",
+      "series": "Les Pompiers",
+      "volume": 23,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Les Profs 1. Interro surprise",
+      "series": "Les Profs",
+      "volume": 1,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Les Profs 27. Retraite à point",
+      "series": "Les Profs",
+      "volume": 27,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Les Profs refont l'Histoire 3. Tome 3",
+      "series": "Les Profs refont l'Histoire",
+      "volume": 3,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Les Profs refont l'Histoire 1. Tome 1",
+      "series": "Les Profs refont l'Histoire",
+      "volume": 1,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Les Rugbymen 3. On n'est pas venus pour être là !",
+      "series": "Les Rugbymen",
+      "volume": 3,
       "date": "2027-01-06",
       "publisher": "Bamboo",
       "isbn": ""
@@ -3513,6 +3639,15 @@
     },
     {
       "type": "manga",
+      "title": "Arte Vol.22 アルテ",
+      "series": "Arte",
+      "volume": 22,
+      "date": "2027-02-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
       "title": "Fleurs & Dragons Vol.4 ひとりぼっちの花娘は檻の中の竜騎士に恋願う",
       "series": "Fleurs & Dragons",
       "volume": 4,
@@ -3732,6 +3867,24 @@
       "title": "Petite faiseuse de livres (la) - Partie 2 Vol.12 本好きの下剋上 ～司書になるためには手段を選んでいられません～ 第二部 「本のためなら巫女になる！",
       "series": "Petite faiseuse de livres (la) - Partie 2",
       "volume": 12,
+      "date": "2027-03-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Prisoners of Twilight-Town Vol.2 黄昏町プリズナーズ",
+      "series": "Prisoners of Twilight-Town",
+      "volume": 2,
+      "date": "2027-03-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Prisoners of Twilight-Town Vol.1 黄昏町プリズナーズ",
+      "series": "Prisoners of Twilight-Town",
+      "volume": 1,
       "date": "2027-03-03",
       "publisher": "",
       "isbn": ""
