@@ -3072,9 +3072,63 @@
     },
     {
       "type": "bd",
+      "title": "Les Rugbymen 20. On va finir en botté !",
+      "series": "Les Rugbymen",
+      "volume": 20,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Les Schtroumpfs 18. Docteur Schtroumpf",
+      "series": "Les Schtroumpfs",
+      "volume": 18,
+      "date": "2027-01-06",
+      "publisher": "Le Lombard",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Les Super Sisters 1. Privée de laser",
+      "series": "Les Super Sisters",
+      "volume": 1,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
       "title": "Les Tuniques bleues 50. La traque",
       "series": "Les Tuniques bleues",
       "volume": 50,
+      "date": "2027-01-06",
+      "publisher": "Dupuis",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Les Tuniques bleues 53. Sang bleu chez les Bleus",
+      "series": "Les Tuniques bleues",
+      "volume": 53,
+      "date": "2027-01-06",
+      "publisher": "Dupuis",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Lucky Luke (Dupuis) 11. Lucky Luke contre Joss Jamon",
+      "series": "Lucky Luke (Dupuis)",
+      "volume": 11,
+      "date": "2027-01-06",
+      "publisher": "Dupuis",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Lucky Luke (Dupuis) 29. Des barbelés sur la prairie",
+      "series": "Lucky Luke (Dupuis)",
+      "volume": 29,
       "date": "2027-01-06",
       "publisher": "Dupuis",
       "isbn": ""
@@ -3113,6 +3167,33 @@
       "volume": 7,
       "date": "2027-01-06",
       "publisher": "Dupuis",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Marsupilami 3. Mars le noir",
+      "series": "Marsupilami",
+      "volume": 3,
+      "date": "2027-01-06",
+      "publisher": "Dupuis",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Mes cop's 7. L'Enfer des devoirs",
+      "series": "Mes cop's",
+      "volume": 7,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Mes cop's 12. Ma première Cop' du monde",
+      "series": "Mes cop's",
+      "volume": 12,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
       "isbn": ""
     },
     {
@@ -3162,6 +3243,15 @@
     },
     {
       "type": "manga",
+      "title": "RatCAILLE de bibliothèque 10. Tome 10",
+      "series": "RatCAILLE de bibliothèque",
+      "volume": 10,
+      "date": "2027-01-06",
+      "publisher": "Nobi Nobi",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
       "title": "Rave - The Groove Adventure Vol.16 Rave - レイヴ",
       "series": "Rave - The Groove Adventure",
       "volume": 16,
@@ -3203,6 +3293,33 @@
       "volume": 8,
       "date": "2027-01-06",
       "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Spirou et Fantasio 5. Les Voleurs du Marsupilami",
+      "series": "Spirou et Fantasio",
+      "volume": 5,
+      "date": "2027-01-06",
+      "publisher": "Dupuis",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Spirou et Fantasio 12. Le Nid des Marsupilamis",
+      "series": "Spirou et Fantasio",
+      "volume": 12,
+      "date": "2027-01-06",
+      "publisher": "Dupuis",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Studio Danse 11. Tome 11",
+      "series": "Studio Danse",
+      "volume": 11,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
       "isbn": ""
     },
     {
