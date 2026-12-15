@@ -3252,6 +3252,15 @@
     },
     {
       "type": "manga",
+      "title": "Prince part pour l'Ouest (Le) Vol.1 無用の皇子は西に向き",
+      "series": "Prince part pour l'Ouest (Le)",
+      "volume": 1,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
       "title": "Racaille de bibliothèque Vol.10 税金で買った本",
       "series": "Racaille de bibliothèque",
       "volume": 10,
@@ -3377,6 +3386,24 @@
       "isbn": ""
     },
     {
+      "type": "bd",
+      "title": "Triple Galop 2. Tome 2",
+      "series": "Triple Galop",
+      "volume": 2,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Triple Galop 7. Tome 7",
+      "series": "Triple Galop",
+      "volume": 7,
+      "date": "2027-01-06",
+      "publisher": "Bamboo",
+      "isbn": ""
+    },
+    {
       "type": "manga",
       "title": "Usagi Yojimbo Vol.34 兎用心棒",
       "series": "Usagi Yojimbo",
@@ -3419,6 +3446,15 @@
       "volume": 4,
       "date": "2027-01-06",
       "publisher": "Le Lombard",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Yoko Tsuno 25. La servante de Lucifer",
+      "series": "Yoko Tsuno",
+      "volume": 25,
+      "date": "2027-01-06",
+      "publisher": "Dupuis",
       "isbn": ""
     },
     {
@@ -4119,6 +4155,15 @@
       "title": "Assassin's Creed Shadows - Les légendes d'Iga Vol.3 アサシンクリードシャドウズ 伊賀の物語",
       "series": "Assassin's Creed Shadows - Les légendes d'Iga",
       "volume": 3,
+      "date": "2027-03-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Carnets de l’apothicaire (les) - Enquêtes à la cour Vol.22 薬屋のひとりごと~猫猫の後宮謎解き手帳~",
+      "series": "Carnets de l’apothicaire (les) - Enquêtes à la cour",
+      "volume": 22,
       "date": "2027-03-04",
       "publisher": "",
       "isbn": ""
