@@ -3134,6 +3134,15 @@
       "isbn": ""
     },
     {
+      "type": "manga",
+      "title": "Little Mushroom Vol.1 小蘑菇",
+      "series": "Little Mushroom",
+      "volume": 1,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
       "type": "bd",
       "title": "Lucky Luke (Dupuis) 11. Lucky Luke contre Joss Jamon",
       "series": "Lucky Luke (Dupuis)",
@@ -3306,6 +3315,15 @@
     },
     {
       "type": "manga",
+      "title": "Serena Vol.1 세레나",
+      "series": "Serena",
+      "volume": 1,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
       "title": "Snowball Earth Vol.8 スノウボールアース",
       "series": "Snowball Earth",
       "volume": 8,
@@ -3360,11 +3378,11 @@
     },
     {
       "type": "manga",
-      "title": "Tani & Suzuki - You and I are polar opposites Vol.7 正反対な君と僕",
+      "title": "Tani & Suzuki - You and I are polar opposites 7. Tome 7",
       "series": "Tani & Suzuki - You and I are polar opposites",
       "volume": 7,
       "date": "2027-01-06",
-      "publisher": "",
+      "publisher": "Nobi Nobi",
       "isbn": ""
     },
     {
@@ -3405,11 +3423,11 @@
     },
     {
       "type": "manga",
-      "title": "Usagi Yojimbo Vol.34 兎用心棒",
+      "title": "Usagi Yojimbo 34. Tome 34",
       "series": "Usagi Yojimbo",
       "volume": 34,
       "date": "2027-01-06",
-      "publisher": "",
+      "publisher": "Paquet",
       "isbn": ""
     },
     {
@@ -3993,6 +4011,15 @@
       "title": "Kaijin Fugeki Vol.9 灰仭巫覡",
       "series": "Kaijin Fugeki",
       "volume": 9,
+      "date": "2027-03-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Make A Girl Vol.2 メイクアガール",
+      "series": "Make A Girl",
+      "volume": 2,
       "date": "2027-03-03",
       "publisher": "",
       "isbn": ""
