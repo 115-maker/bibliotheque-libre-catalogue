@@ -3540,6 +3540,15 @@
     },
     {
       "type": "manga",
+      "title": "Cuisine du Tengu (la) Vol.5 天狗の台所",
+      "series": "Cuisine du Tengu (la)",
+      "volume": 5,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
       "title": "Deep 3 Vol.13 ディープスリー",
       "series": "Deep 3",
       "volume": 13,
@@ -3624,6 +3633,15 @@
       "title": "Iruma à l’école des démons Vol.38 魔入りました!入間くん",
       "series": "Iruma à l’école des démons",
       "volume": 38,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Kirio Fanclub Vol.6 霧尾ファンクラブ",
+      "series": "Kirio Fanclub",
+      "volume": 6,
       "date": "2027-02-03",
       "publisher": "",
       "isbn": ""
