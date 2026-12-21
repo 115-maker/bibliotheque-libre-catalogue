@@ -3378,11 +3378,11 @@
     },
     {
       "type": "manga",
-      "title": "Tani & Suzuki - You and I are polar opposites 7. Tome 7",
+      "title": "Tani & Suzuki - You and I are polar opposites Vol.7 正反対な君と僕",
       "series": "Tani & Suzuki - You and I are polar opposites",
       "volume": 7,
       "date": "2027-01-06",
-      "publisher": "Nobi Nobi",
+      "publisher": "",
       "isbn": ""
     },
     {
@@ -3471,6 +3471,15 @@
       "title": "Yoko Tsuno 25. La servante de Lucifer",
       "series": "Yoko Tsuno",
       "volume": 25,
+      "date": "2027-01-06",
+      "publisher": "Dupuis",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Zombillénium 1. Gretchen",
+      "series": "Zombillénium",
+      "volume": 1,
       "date": "2027-01-06",
       "publisher": "Dupuis",
       "isbn": ""
@@ -4137,6 +4146,15 @@
       "title": "Strange Lessons by Professor Terror Vol.3 テロール教授の怪しい授業",
       "series": "Strange Lessons by Professor Terror",
       "volume": 3,
+      "date": "2027-03-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Tenkaichi - The Greatest Warrior Under the Rising Sun Vol.1 テンカイチ 日本最強武芸者決定戦",
+      "series": "Tenkaichi - The Greatest Warrior Under the Rising Sun",
+      "volume": 1,
       "date": "2027-03-03",
       "publisher": "",
       "isbn": ""
