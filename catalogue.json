@@ -3387,6 +3387,15 @@
     },
     {
       "type": "manga",
+      "title": "Télomère Vol.1 テロメア",
+      "series": "Télomère",
+      "volume": 1,
+      "date": "2027-01-06",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
       "title": "The Ogre's bride Vol.4 鬼の花嫁",
       "series": "The Ogre's bride",
       "volume": 4,
@@ -4233,6 +4242,15 @@
     },
     {
       "type": "manga",
+      "title": "Arifureta - De zéro à Héros Vol.16 ありふれた職業で世界最強",
+      "series": "Arifureta - De zéro à Héros",
+      "volume": 16,
+      "date": "2027-03-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
       "title": "Assassin's Creed Shadows - Les légendes d'Iga Vol.3 アサシンクリードシャドウズ 伊賀の物語",
       "series": "Assassin's Creed Shadows - Les légendes d'Iga",
       "volume": 3,
@@ -4245,6 +4263,15 @@
       "title": "Carnets de l’apothicaire (les) - Enquêtes à la cour Vol.22 薬屋のひとりごと~猫猫の後宮謎解き手帳~",
       "series": "Carnets de l’apothicaire (les) - Enquêtes à la cour",
       "volume": 22,
+      "date": "2027-03-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Comment Cacher le Fils de l'Empereur Vol.6 황제의 아이를 숨기는 방법",
+      "series": "Comment Cacher le Fils de l'Empereur",
+      "volume": 6,
       "date": "2027-03-04",
       "publisher": "",
       "isbn": ""
@@ -4299,6 +4326,24 @@
       "title": "Fleurs & Dragons Vol.4 ひとりぼっちの花娘は檻の中の竜騎士に恋願う",
       "series": "Fleurs & Dragons",
       "volume": 4,
+      "date": "2027-03-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Into the light once again Vol.3 다시 한 번, 빛 속으로",
+      "series": "Into the light once again",
+      "volume": 3,
+      "date": "2027-03-04",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Légende Vivante Vol.19 ここは俺に任せて先に行けと言ってから10年がたったら伝説になっていた。",
+      "series": "Légende Vivante",
+      "volume": 19,
       "date": "2027-03-04",
       "publisher": "",
       "isbn": ""
