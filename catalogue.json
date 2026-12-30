@@ -2937,7 +2937,7 @@
     },
     {
       "type": "bd",
-      "title": "Les Enquêtes de Violette 1. top humour",
+      "title": "Les Enquêtes de Violette 1. Tome 1",
       "series": "Les Enquêtes de Violette",
       "volume": 1,
       "date": "2027-01-06",
@@ -3266,6 +3266,15 @@
       "volume": 12,
       "date": "2027-01-06",
       "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "bd",
+      "title": "Orients perdus - L'aventure de Théodore Lascaris 2. Syrie, Mésopotamie, Arabie",
+      "series": "Orients perdus - L'aventure de Théodore Lascaris",
+      "volume": 2,
+      "date": "2027-01-06",
+      "publisher": "Daniel Maghen",
       "isbn": ""
     },
     {
