@@ -3468,11 +3468,11 @@
     },
     {
       "type": "manga",
-      "title": "Wistoria - Wand and Sword Vol.15 杖と剣のウィストリア",
+      "title": "Wistoria - Wand and Sword 15. Tome 15",
       "series": "Wistoria - Wand and Sword",
       "volume": 15,
       "date": "2027-01-06",
-      "publisher": "",
+      "publisher": "Pika",
       "isbn": ""
     },
     {
@@ -3482,6 +3482,15 @@
       "volume": 29,
       "date": "2027-01-06",
       "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "XXX Holic 12. Tome 12",
+      "series": "XXX Holic",
+      "volume": 12,
+      "date": "2027-01-06",
+      "publisher": "Pika",
       "isbn": ""
     },
     {
@@ -3570,6 +3579,15 @@
       "title": "Blue Lock Vol.37 ブルーロック",
       "series": "Blue Lock",
       "volume": 37,
+      "date": "2027-02-03",
+      "publisher": "",
+      "isbn": ""
+    },
+    {
+      "type": "manga",
+      "title": "Bushinden - La lame et le poing divins Vol.1 武神伝 生贄に捧げられた俺は、神に拾われ武を極める",
+      "series": "Bushinden - La lame et le poing divins",
+      "volume": 1,
       "date": "2027-02-03",
       "publisher": "",
       "isbn": ""
